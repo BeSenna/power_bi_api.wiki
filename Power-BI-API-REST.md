@@ -101,4 +101,5 @@ Através do Windows PowerShell (ISE) é possível executar vários comandos para
 * ###  **Power Query e Power BI**
 * ###  **Python**
 
+Escrevi e testei um código em python funcional para poder consumir algumas API e deixo aberto para quem quiser acrescentar melhorias no código pois não sou exatamente um expert na linguagem.
 
