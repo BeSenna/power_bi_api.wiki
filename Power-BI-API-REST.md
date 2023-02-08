@@ -85,20 +85,20 @@ A forma mais simples de utilizar a API é através da própria página de docume
 Nesta documentação irei focar especificamente nos escopos de administração da API com foco em métricas de utilização e consumo de informações do Power BI Service porém irei resumir brevemente as formas que conheço para consumir a API.
 
 
-* Página da documentação da API
+* **Página da documentação da API**
 
 Está é a forma mais simples de consumir a API. Basicamente você precisa acessar a pagina da documentação e escolher qual chamada você que acessar e clicar em experimente e pronto você já estará utilizando a API. Em cada chamada você poderá ver quais as limitações da API, por exemplo, APIs de admin você necessariamente precisa ser um administrador Power BI ou Office 365 para utilizar. 
 
 Para tarefas do dia a dia considero esta a melhor opção para consumir as APIs do Power BI
 
-* Power BI PowerShell Cmdlets
+* **Power BI PowerShell Cmdlets**
 
 Através do Windows PowerShell (ISE) é possível executar vários comandos para consumir a API. Está solução também é bem prática, principalmente quando quereremos utilizar APIs para adicionar ou deletar reports ou workspaces por exemplo. Deixarei abaixo o link para uma documentação que pode auxiliar na utilização.
 
 [Acompanhar atividades do usuário no Power BI](https://learn.microsoft.com/pt-br/power-bi/admin/service-admin-auditing#use-the-activity-log)
 
 
-* Power Query e Power BI
-* Python
+* **Power Query e Power BI**
+* **Python**
 
 
